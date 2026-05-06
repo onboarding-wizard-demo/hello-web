@@ -1,0 +1,16 @@
+{
+  "name": "hello-web",
+  "version": "0.1.0",
+  "description": "Web frontend that calls hello-api",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.21.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
